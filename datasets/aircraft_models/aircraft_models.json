@@ -1,0 +1,446 @@
+[
+  {
+    "icao_type_designator": "A19N",
+    "aircraft": "Airbus A319neo",
+    "manufacturer": "Airbus",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "A20N",
+    "aircraft": "Airbus A320neo",
+    "manufacturer": "Airbus",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "A21N",
+    "aircraft": "Airbus A321neo",
+    "manufacturer": "Airbus",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "A318",
+    "aircraft": "Airbus A318",
+    "manufacturer": "Airbus",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "A319",
+    "aircraft": "Airbus A319",
+    "manufacturer": "Airbus",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "A320",
+    "aircraft": "Airbus A320",
+    "manufacturer": "Airbus",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "A321",
+    "aircraft": "Airbus A321",
+    "manufacturer": "Airbus",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "A332",
+    "aircraft": "Airbus A330-200",
+    "manufacturer": "Airbus",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "A333",
+    "aircraft": "Airbus A330-300",
+    "manufacturer": "Airbus",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "A338",
+    "aircraft": "Airbus A330-800neo",
+    "manufacturer": "Airbus",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "A339",
+    "aircraft": "Airbus A330-900neo",
+    "manufacturer": "Airbus",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "A342",
+    "aircraft": "Airbus A340-200",
+    "manufacturer": "Airbus",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "A343",
+    "aircraft": "Airbus A340-300",
+    "manufacturer": "Airbus",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "A345",
+    "aircraft": "Airbus A340-500",
+    "manufacturer": "Airbus",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "A346",
+    "aircraft": "Airbus A340-600",
+    "manufacturer": "Airbus",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "A359",
+    "aircraft": "Airbus A350-900",
+    "manufacturer": "Airbus",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "A35K",
+    "aircraft": "Airbus A350-1000",
+    "manufacturer": "Airbus",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "A388",
+    "aircraft": "Airbus A380-800",
+    "manufacturer": "Airbus",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "BCS1",
+    "aircraft": "Airbus A220-100",
+    "manufacturer": "Airbus",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "BCS3",
+    "aircraft": "Airbus A220-300",
+    "manufacturer": "Airbus",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "B712",
+    "aircraft": "Boeing 717-200",
+    "manufacturer": "Boeing",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "B722",
+    "aircraft": "Boeing 727-200",
+    "manufacturer": "Boeing",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "B732",
+    "aircraft": "Boeing 737-200",
+    "manufacturer": "Boeing",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "B733",
+    "aircraft": "Boeing 737-300",
+    "manufacturer": "Boeing",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "B734",
+    "aircraft": "Boeing 737-400",
+    "manufacturer": "Boeing",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "B735",
+    "aircraft": "Boeing 737-500",
+    "manufacturer": "Boeing",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "B736",
+    "aircraft": "Boeing 737-600",
+    "manufacturer": "Boeing",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "B737",
+    "aircraft": "Boeing 737-700",
+    "manufacturer": "Boeing",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "B738",
+    "aircraft": "Boeing 737-800",
+    "manufacturer": "Boeing",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "B739",
+    "aircraft": "Boeing 737-900",
+    "manufacturer": "Boeing",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "B38M",
+    "aircraft": "Boeing 737 MAX 8",
+    "manufacturer": "Boeing",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "B39M",
+    "aircraft": "Boeing 737 MAX 9",
+    "manufacturer": "Boeing",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "B3XM",
+    "aircraft": "Boeing 737 MAX 10",
+    "manufacturer": "Boeing",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "B741",
+    "aircraft": "Boeing 747-100",
+    "manufacturer": "Boeing",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "B742",
+    "aircraft": "Boeing 747-200",
+    "manufacturer": "Boeing",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "B743",
+    "aircraft": "Boeing 747-300",
+    "manufacturer": "Boeing",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "B744",
+    "aircraft": "Boeing 747-400",
+    "manufacturer": "Boeing",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "B748",
+    "aircraft": "Boeing 747-8",
+    "manufacturer": "Boeing",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "B752",
+    "aircraft": "Boeing 757-200",
+    "manufacturer": "Boeing",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "B753",
+    "aircraft": "Boeing 757-300",
+    "manufacturer": "Boeing",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "B762",
+    "aircraft": "Boeing 767-200",
+    "manufacturer": "Boeing",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "B763",
+    "aircraft": "Boeing 767-300",
+    "manufacturer": "Boeing",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "B764",
+    "aircraft": "Boeing 767-400",
+    "manufacturer": "Boeing",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "B772",
+    "aircraft": "Boeing 777-200",
+    "manufacturer": "Boeing",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "B77L",
+    "aircraft": "Boeing 777-200LR",
+    "manufacturer": "Boeing",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "B773",
+    "aircraft": "Boeing 777-300",
+    "manufacturer": "Boeing",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "B77W",
+    "aircraft": "Boeing 777-300ER",
+    "manufacturer": "Boeing",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "B788",
+    "aircraft": "Boeing 787-8 Dreamliner",
+    "manufacturer": "Boeing",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "B789",
+    "aircraft": "Boeing 787-9 Dreamliner",
+    "manufacturer": "Boeing",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "B78X",
+    "aircraft": "Boeing 787-10 Dreamliner",
+    "manufacturer": "Boeing",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "E170",
+    "aircraft": "Embraer E170",
+    "manufacturer": "Embraer",
+    "category": "Regional jet"
+  },
+  {
+    "icao_type_designator": "E175",
+    "aircraft": "Embraer E175",
+    "manufacturer": "Embraer",
+    "category": "Regional jet"
+  },
+  {
+    "icao_type_designator": "E190",
+    "aircraft": "Embraer E190",
+    "manufacturer": "Embraer",
+    "category": "Regional jet"
+  },
+  {
+    "icao_type_designator": "E195",
+    "aircraft": "Embraer E195",
+    "manufacturer": "Embraer",
+    "category": "Regional jet"
+  },
+  {
+    "icao_type_designator": "E290",
+    "aircraft": "Embraer E190-E2",
+    "manufacturer": "Embraer",
+    "category": "Regional jet"
+  },
+  {
+    "icao_type_designator": "E295",
+    "aircraft": "Embraer E195-E2",
+    "manufacturer": "Embraer",
+    "category": "Regional jet"
+  },
+  {
+    "icao_type_designator": "CRJ2",
+    "aircraft": "Bombardier CRJ200",
+    "manufacturer": "Bombardier",
+    "category": "Regional jet"
+  },
+  {
+    "icao_type_designator": "CRJ7",
+    "aircraft": "Bombardier CRJ700",
+    "manufacturer": "Bombardier",
+    "category": "Regional jet"
+  },
+  {
+    "icao_type_designator": "CRJ9",
+    "aircraft": "Bombardier CRJ900",
+    "manufacturer": "Bombardier",
+    "category": "Regional jet"
+  },
+  {
+    "icao_type_designator": "CRJX",
+    "aircraft": "Bombardier CRJ1000",
+    "manufacturer": "Bombardier",
+    "category": "Regional jet"
+  },
+  {
+    "icao_type_designator": "DH8D",
+    "aircraft": "De Havilland Dash 8-400",
+    "manufacturer": "De Havilland Canada",
+    "category": "Turboprop"
+  },
+  {
+    "icao_type_designator": "AT72",
+    "aircraft": "ATR 72",
+    "manufacturer": "ATR",
+    "category": "Turboprop"
+  },
+  {
+    "icao_type_designator": "AT76",
+    "aircraft": "ATR 72-600",
+    "manufacturer": "ATR",
+    "category": "Turboprop"
+  },
+  {
+    "icao_type_designator": "AT45",
+    "aircraft": "ATR 42-500",
+    "manufacturer": "ATR",
+    "category": "Turboprop"
+  },
+  {
+    "icao_type_designator": "MD11",
+    "aircraft": "McDonnell Douglas MD-11",
+    "manufacturer": "McDonnell Douglas",
+    "category": "Wide-body"
+  },
+  {
+    "icao_type_designator": "MD82",
+    "aircraft": "McDonnell Douglas MD-82",
+    "manufacturer": "McDonnell Douglas",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "MD83",
+    "aircraft": "McDonnell Douglas MD-83",
+    "manufacturer": "McDonnell Douglas",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "MD88",
+    "aircraft": "McDonnell Douglas MD-88",
+    "manufacturer": "McDonnell Douglas",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "MD90",
+    "aircraft": "McDonnell Douglas MD-90",
+    "manufacturer": "McDonnell Douglas",
+    "category": "Narrow-body"
+  },
+  {
+    "icao_type_designator": "CONC",
+    "aircraft": "Aérospatiale/BAC Concorde",
+    "manufacturer": "BAC/Aérospatiale",
+    "category": "Supersonic"
+  },
+  {
+    "icao_type_designator": "C172",
+    "aircraft": "Cessna 172 Skyhawk",
+    "manufacturer": "Cessna",
+    "category": "General aviation"
+  },
+  {
+    "icao_type_designator": "C152",
+    "aircraft": "Cessna 152",
+    "manufacturer": "Cessna",
+    "category": "General aviation"
+  },
+  {
+    "icao_type_designator": "C208",
+    "aircraft": "Cessna 208 Caravan",
+    "manufacturer": "Cessna",
+    "category": "Turboprop"
+  },
+  {
+    "icao_type_designator": "PC12",
+    "aircraft": "Pilatus PC-12",
+    "manufacturer": "Pilatus",
+    "category": "Turboprop"
+  }
+]

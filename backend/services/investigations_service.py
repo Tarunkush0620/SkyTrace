@@ -1,0 +1,147 @@
+"""
+SKYTRACE Safety & Investigation Intelligence Registry.
+Links strictly to official public investigation authorities and safety programs.
+No unverified claims or algorithmic accident conclusions.
+"""
+
+OFFICIAL_SOURCES = [
+    {
+        "id": "aaib-in",
+        "name": "AAIB India",
+        "full_name": "Aircraft Accident Investigation Bureau (India)",
+        "country": "India",
+        "url": "https://www.aaib.gov.in/",
+        "scope": "Official civil aircraft accident & serious incident investigation reports in India.",
+        "status": "official_authority",
+    },
+    {
+        "id": "ntsb-us",
+        "name": "NTSB",
+        "full_name": "National Transportation Safety Board (USA)",
+        "country": "United States",
+        "url": "https://www.ntsb.gov/safety/data/pages/Data_Stats.aspx",
+        "scope": "Public aviation accident database, docket files, and safety recommendations.",
+        "status": "official_authority",
+    },
+    {
+        "id": "bea-fr",
+        "name": "BEA",
+        "full_name": "Bureau d'Enquêtes et d'Analyses (France)",
+        "country": "France",
+        "url": "https://www.bea.aero/en/",
+        "scope": "Official safety investigation reports, studies, and technical analyses.",
+        "status": "official_authority",
+    },
+    {
+        "id": "atsb-au",
+        "name": "ATSB",
+        "full_name": "Australian Transport Safety Bureau",
+        "country": "Australia",
+        "url": "https://www.atsb.gov.au/",
+        "scope": "Aviation occurrence reports and educational black-box fact sheets.",
+        "status": "official_authority",
+    },
+    {
+        "id": "uk-aaib",
+        "name": "UK AAIB",
+        "full_name": "Air Accidents Investigation Branch (UK)",
+        "country": "United Kingdom",
+        "url": "https://www.gov.uk/government/organisations/air-accidents-investigation-branch",
+        "scope": "Official UK civil aircraft accident bulletins and formal reports.",
+        "status": "official_authority",
+    },
+    {
+        "id": "nasa-asrs",
+        "name": "NASA ASRS",
+        "full_name": "Aviation Safety Reporting System",
+        "country": "United States",
+        "url": "https://asrsdbol.arc.nasa.gov/",
+        "scope": "Voluntary, de-identified safety reports (NOT independently verified investigation findings).",
+        "status": "voluntary_reports",
+    },
+]
+
+INVESTIGATION_REFERENCES = [
+    {
+        "id": "ref-aaib-portal",
+        "title": "India Civil Aviation Final Investigation Reports",
+        "authority": "AAIB India",
+        "region": "India",
+        "status": "FINAL REPORT",
+        "occurrence_type": "Official Report Repository",
+        "summary": "Accepted final investigation reports and safety recommendations published to prevent future accidents rather than assign blame.",
+        "source_url": "https://www.aaib.gov.in/",
+        "verified": True,
+    },
+    {
+        "id": "ref-ntsb-db",
+        "title": "NTSB Aviation Accident & Incident Database",
+        "authority": "NTSB",
+        "region": "United States",
+        "status": "FINAL REPORT",
+        "occurrence_type": "Historical Safety Dataset",
+        "summary": "Searchable official database of US and selected international civil aviation investigations with probable cause findings and dockets.",
+        "source_url": "https://www.ntsb.gov/Pages/AviationQuery.aspx",
+        "verified": True,
+    },
+    {
+        "id": "ref-atsb-bb",
+        "title": "Black Box Flight Recorders Educational Fact Sheet",
+        "authority": "ATSB",
+        "region": "Australia",
+        "status": "FINAL REPORT",
+        "occurrence_type": "Educational Safety Guidance",
+        "summary": "Explains Flight Data Recorders (FDR), Cockpit Voice Recorders (CVR), crash survivability, and how investigators analyze recorded evidence.",
+        "source_url": "https://www.atsb.gov.au/publications/educational-fact-sheet/2022/aviation/black-box-flight-recorders",
+        "verified": True,
+    },
+    {
+        "id": "ref-bea-reports",
+        "title": "BEA Safety Investigation Publications",
+        "authority": "BEA",
+        "region": "Europe",
+        "status": "PRELIMINARY",
+        "occurrence_type": "Investigation Archive",
+        "summary": "Official preliminary, interim, and final reports covering commercial, general aviation, and helicopter safety investigations.",
+        "source_url": "https://www.bea.aero/en/",
+        "verified": True,
+    },
+    {
+        "id": "ref-nasa-asrs",
+        "title": "NASA ASRS Voluntary Safety Incident Reports",
+        "authority": "NASA ASRS",
+        "region": "Global",
+        "status": "ONGOING",
+        "occurrence_type": "De-identified Voluntary Reports",
+        "summary": "Confidential, de-identified pilot/ATC/maintenance reports supporting human-factors research. Individual report narratives are not independently verified findings.",
+        "source_url": "https://asrsdbol.arc.nasa.gov/",
+        "verified": True,
+    },
+]
+
+SAFETY_RECOMMENDATIONS = [
+    {
+        "id": "rec-fdr-25h",
+        "number": "REC-CVR-25H",
+        "issuing_authority": "FAA / ICAO Guidance",
+        "description": "Transition toward extended 25-hour Cockpit Voice Recorder (CVR) recording duration on newly manufactured transport-category aircraft to preserve critical context.",
+        "response_status": "Adopted / Phasing In",
+        "source_url": "https://www.ntsb.gov/",
+    },
+    {
+        "id": "rec-adsb-out",
+        "number": "REC-SURV-ADSB",
+        "issuing_authority": "ICAO / Global Regulators",
+        "description": "Expand satellite-assisted and terrestrial ADS-B surveillance in oceanic and remote airspace to reduce search-and-rescue localization time.",
+        "response_status": "In Progress",
+        "source_url": "https://www.icao.int/api-data-service",
+    },
+    {
+        "id": "rec-weather-sigmet",
+        "number": "REC-WX-SIGMET",
+        "issuing_authority": "WMO / AviationWeather.gov",
+        "description": "Standardize timely digital SIGMET, icing, and volcanic ash advisory dissemination to flight dispatchers, crews, and aviation safety platforms.",
+        "response_status": "Active Standard",
+        "source_url": "https://aviationweather.gov/data/api/",
+    },
+]

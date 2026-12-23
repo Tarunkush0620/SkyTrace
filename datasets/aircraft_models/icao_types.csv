@@ -1,0 +1,75 @@
+icao_type_designator,aircraft,manufacturer,category
+A19N,Airbus A319neo,Airbus,Narrow-body
+A20N,Airbus A320neo,Airbus,Narrow-body
+A21N,Airbus A321neo,Airbus,Narrow-body
+A318,Airbus A318,Airbus,Narrow-body
+A319,Airbus A319,Airbus,Narrow-body
+A320,Airbus A320,Airbus,Narrow-body
+A321,Airbus A321,Airbus,Narrow-body
+A332,Airbus A330-200,Airbus,Wide-body
+A333,Airbus A330-300,Airbus,Wide-body
+A338,Airbus A330-800neo,Airbus,Wide-body
+A339,Airbus A330-900neo,Airbus,Wide-body
+A342,Airbus A340-200,Airbus,Wide-body
+A343,Airbus A340-300,Airbus,Wide-body
+A345,Airbus A340-500,Airbus,Wide-body
+A346,Airbus A340-600,Airbus,Wide-body
+A359,Airbus A350-900,Airbus,Wide-body
+A35K,Airbus A350-1000,Airbus,Wide-body
+A388,Airbus A380-800,Airbus,Wide-body
+BCS1,Airbus A220-100,Airbus,Narrow-body
+BCS3,Airbus A220-300,Airbus,Narrow-body
+B712,Boeing 717-200,Boeing,Narrow-body
+B722,Boeing 727-200,Boeing,Narrow-body
+B732,Boeing 737-200,Boeing,Narrow-body
+B733,Boeing 737-300,Boeing,Narrow-body
+B734,Boeing 737-400,Boeing,Narrow-body
+B735,Boeing 737-500,Boeing,Narrow-body
+B736,Boeing 737-600,Boeing,Narrow-body
+B737,Boeing 737-700,Boeing,Narrow-body
+B738,Boeing 737-800,Boeing,Narrow-body
+B739,Boeing 737-900,Boeing,Narrow-body
+B38M,Boeing 737 MAX 8,Boeing,Narrow-body
+B39M,Boeing 737 MAX 9,Boeing,Narrow-body
+B3XM,Boeing 737 MAX 10,Boeing,Narrow-body
+B741,Boeing 747-100,Boeing,Wide-body
+B742,Boeing 747-200,Boeing,Wide-body
+B743,Boeing 747-300,Boeing,Wide-body
+B744,Boeing 747-400,Boeing,Wide-body
+B748,Boeing 747-8,Boeing,Wide-body
+B752,Boeing 757-200,Boeing,Narrow-body
+B753,Boeing 757-300,Boeing,Narrow-body
+B762,Boeing 767-200,Boeing,Wide-body
+B763,Boeing 767-300,Boeing,Wide-body
+B764,Boeing 767-400,Boeing,Wide-body
+B772,Boeing 777-200,Boeing,Wide-body
+B77L,Boeing 777-200LR,Boeing,Wide-body
+B773,Boeing 777-300,Boeing,Wide-body
+B77W,Boeing 777-300ER,Boeing,Wide-body
+B788,Boeing 787-8 Dreamliner,Boeing,Wide-body
+B789,Boeing 787-9 Dreamliner,Boeing,Wide-body
+B78X,Boeing 787-10 Dreamliner,Boeing,Wide-body
+E170,Embraer E170,Embraer,Regional jet
+E175,Embraer E175,Embraer,Regional jet
+E190,Embraer E190,Embraer,Regional jet
+E195,Embraer E195,Embraer,Regional jet
+E290,Embraer E190-E2,Embraer,Regional jet
+E295,Embraer E195-E2,Embraer,Regional jet
+CRJ2,Bombardier CRJ200,Bombardier,Regional jet
+CRJ7,Bombardier CRJ700,Bombardier,Regional jet
+CRJ9,Bombardier CRJ900,Bombardier,Regional jet
+CRJX,Bombardier CRJ1000,Bombardier,Regional jet
+DH8D,De Havilland Dash 8-400,De Havilland Canada,Turboprop
+AT72,ATR 72,ATR,Turboprop
+AT76,ATR 72-600,ATR,Turboprop
+AT45,ATR 42-500,ATR,Turboprop
+MD11,McDonnell Douglas MD-11,McDonnell Douglas,Wide-body
+MD82,McDonnell Douglas MD-82,McDonnell Douglas,Narrow-body
+MD83,McDonnell Douglas MD-83,McDonnell Douglas,Narrow-body
+MD88,McDonnell Douglas MD-88,McDonnell Douglas,Narrow-body
+MD90,McDonnell Douglas MD-90,McDonnell Douglas,Narrow-body
+CONC,Aérospatiale/BAC Concorde,BAC/Aérospatiale,Supersonic
+C172,Cessna 172 Skyhawk,Cessna,General aviation
+C152,Cessna 152,Cessna,General aviation
+C208,Cessna 208 Caravan,Cessna,Turboprop
+PC12,Pilatus PC-12,Pilatus,Turboprop

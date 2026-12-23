@@ -1,0 +1,31 @@
+# Secrets & local env
+.env
+backend/.env
+frontend/.env
+*.env.local
+*.local
+
+# Large downloadable datasets & compiled DBs (regenerate with backend/dataset_importer.py)
+datasets/processed/*.db
+datasets/processed/*.sqlite*
+datasets/processed/*.parquet
+datasets/aircraft_registry/*.zip
+datasets/aircraft_registry/*.gz
+datasets/aircraft_registry/*.csv
+datasets/airports/*.csv
+*.pt
+*.pth
+
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Logs / OS
+*.log
+.DS_Store
+Thumbs.db
